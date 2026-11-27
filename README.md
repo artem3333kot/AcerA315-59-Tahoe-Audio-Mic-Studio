@@ -10,7 +10,7 @@
 ![Codec](https://img.shields.io/badge/Codec-Realtek%20ALC256-green?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-[🌐 Launch Web Studio](https://artem3333kot.github.io/AcerA315-59-Tahoe-Audio-Mic-Studio/) • [📦 Download Kext (Releases)](../../releases) • [🐛 Report an Issue](../../issues)
+[🌐 Launch Web Studio](https://acera315-kext-studio.ai.studio) • [📦 Download Kext (Releases)](../../releases) • [🐛 Report an Issue](../../issues)
 
 </div>
 
